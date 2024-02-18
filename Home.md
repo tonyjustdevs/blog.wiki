@@ -4,14 +4,15 @@ Welcome to the test wiki!
 
 ![](https://mailtrap.io/wp-content/uploads/2020/06/testing_meme3.png)
 
+---
+
+A checklist:  
+-[ ] make a checklist  
+-[x] check a box  
+-[] save a change  
+
+
 ***
-
-A checklist
--[] make a checklist
--[] check a box
--[] save a change
-
-****
 ![Useful markdown cheatsheet](https://github.com/simpledevio/markdown-cheatsheets/blob/master/markdown-cheatsheet.md)
 
 Complete.
