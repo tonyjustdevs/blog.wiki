@@ -1,0 +1,16 @@
+Welcome to the test wiki!
+
+## Test wiki description
+
+![](https://mailtrap.io/wp-content/uploads/2020/06/testing_meme3.png)
+
+***
+
+A checklist
+- [] make a checklist
+- [] check a box
+- [] save a change
+
+****
+
+Complete.
