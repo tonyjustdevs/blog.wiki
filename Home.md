@@ -13,6 +13,6 @@ A checklist:
 
 
 ***
-![Useful markdown cheatsheet](https://github.com/simpledevio/markdown-cheatsheets/blob/master/markdown-cheatsheet.md)
+[Useful markdown cheatsheet](https://github.com/simpledevio/markdown-cheatsheets/blob/master/markdown-cheatsheet.md)
 
 Complete.
