@@ -7,10 +7,11 @@ Welcome to the test wiki!
 ***
 
 A checklist
-- [] make a checklist
-- [] check a box
-- [] save a change
+-[] make a checklist
+-[] check a box
+-[] save a change
 
 ****
+![Useful markdown cheatsheet](https://github.com/simpledevio/markdown-cheatsheets/blob/master/markdown-cheatsheet.md)
 
 Complete.
